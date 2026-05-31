@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "etl-helper"
+version = "0.1.0"
+description = "A CLI tool for building ETL pipelines with AI-assisted transformations"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "ETL Helper Contributors" }]
+dependencies = ["click>=8.0"]
+
+[project.scripts]
+etl = "etl_helper.cli:cli"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/etl_helper"]
